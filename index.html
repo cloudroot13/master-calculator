@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculadora de Notas</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1 id="site-title">Calculadora de Notas</h1>
+    <button id="btn-logout" class="btn hidden">Sair</button>
+  </header>
+
+  <main class="container">
+
+    <!-- LOGIN -->
+    <section id="auth-section" class="center-box">
+      <form id="login-form" class="card">
+        <h3>Login</h3>
+
+        <p><strong>E-mail:</strong> melhorprofessor@teste.com</p>
+        <p><strong>Senha:</strong> alunonota10 </p>
+        <p class="hint">(O melhor trabalho para o melhor professor do mundo!!)</p>
+
+        <label>E-mail
+          <input type="email" id="login-email" required>
+        </label>
+
+        <label>Senha
+          <input type="password" id="login-pass" required>
+        </label>
+
+        <button type="submit" class="btn primary full">Entrar</button>
+      </form>
+    </section>
+
+    <!-- CALCULADORA -->
+    <section id="calculator-section" class="hidden">
+      <form id="grade-form" class="card">
+        <h3>Calcular Média</h3>
+
+        <label>Nota 1
+          <input type="number" id="n1" min="0" max="10" step="0.01" required>
+        </label>
+
+        <label>Nota 2
+          <input type="number" id="n2" min="0" max="10" step="0.01" required>
+        </label>
+
+        <label>Nota 3
+          <input type="number" id="n3" min="0" max="10" step="0.01" required>
+        </label>
+
+        <button type="submit" class="btn primary full">Calcular</button>
+      </form>
+
+      <div id="result" class="card hidden"></div>
+    </section>
+
+  </main>
+  <footer class="footer">
+  <p>Desenvolvido por Gabriel & Faculdade Corporações — 2025</p>
+  <p>@Trabalho que vale nota máxima na melhor matéria!</p>
+</footer>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>

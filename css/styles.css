@@ -1,0 +1,242 @@
+/* ==========================================================================
+   Tema: Dark com verde claro
+   Arquivo: css/styles.css
+   ========================================================================== */
+
+/* --------------------------
+   Variáveis (tema)
+   -------------------------- */
+:root {
+  --bg: #0b1012;                   /* fundo escuro */
+  --card: #0f1a18;                 /* cartão levemente mais claro */
+  --text: #dbeee0;                 /* texto claro */
+  --muted: #98a9a0;                /* texto secundário */
+  --accent: #7fe3a7;               /* verde claro (accent) */
+  --border: rgba(255, 255, 255, 0.04);
+}
+
+/* --------------------------
+   Reset / Global
+   -------------------------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Inter, Arial, sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(180deg, var(--bg) 0%, #071012 100%);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* --------------------------
+   Container / Layout
+   -------------------------- */
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+/* --------------------------
+   Header
+   -------------------------- */
+header {
+  position: relative;
+  background: transparent;
+  padding: 1.25rem 0 2rem 0;
+  text-align: center;
+}
+
+#site-title {
+  font-size: 1.6rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+#btn-logout {
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  padding: 0.45rem 0.65rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+#btn-logout:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 18px rgba(127, 227, 167, 0.06);
+}
+
+#btn-logout:focus-visible {
+  outline: 3px solid rgba(127, 227, 167, 0.14);
+  outline-offset: 2px;
+}
+
+/* --------------------------
+   Card (form / blocos)
+   -------------------------- */
+.card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  border: 1px solid var(--border);
+  padding: 1.25rem;
+  border-radius: 12px;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 6px 18px rgba(2, 6, 8, 0.5);
+}
+
+h3 {
+  color: var(--accent);
+  margin-bottom: 0.85rem;
+}
+
+/* --------------------------
+   Labels & Inputs
+   -------------------------- */
+label {
+  display: block;
+  margin-bottom: 0.85rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  background: transparent;
+  color: var(--text);
+  font-size: 1rem;
+  transition: box-shadow 160ms ease, border-color 160ms ease;
+}
+
+input::placeholder {
+  color: var(--muted);
+}
+
+input:focus,
+input:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(127, 227, 167, 0.08);
+}
+
+/* --------------------------
+   Botões
+   -------------------------- */
+.btn {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+
+.btn.primary {
+  background: var(--accent);
+  color: #042218;
+}
+
+.btn.primary:hover {
+  transform: translateY(-2px);
+}
+
+/* botão: foco visível para acessibilidade */
+.btn:focus-visible {
+  outline: 3px solid rgba(127, 227, 167, 0.14);
+  outline-offset: 2px;
+}
+
+.full {
+  width: 100%;
+}
+
+/* --------------------------
+   Layout específico do login
+   -------------------------- */
+.center-box {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+/* -----------------------------
+   Footer simples estilizado
+------------------------------ */
+.footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+  background: rgba(255, 255, 255, 0.02);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.footer p {
+  margin: 0.3rem 0;
+  transition: 0.2s ease;
+}
+
+.footer p:hover {
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+
+
+
+/* --------------------------
+   Resultado
+   -------------------------- */
+#result p {
+  font-size: 1.15rem;
+  text-align: center;
+  color: var(--text);
+}
+
+/* --------------------------
+   Utilitários
+   -------------------------- */
+.hidden {
+  display: none !important;
+}
+
+/* --------------------------
+   Responsividade
+   -------------------------- */
+@media (max-width: 720px) {
+  .container {
+    padding: 0.8rem;
+  }
+
+  #site-title {
+    font-size: 1.35rem;
+  }
+
+  .card {
+    padding: 1rem;
+    border-radius: 10px;
+  }
+}
